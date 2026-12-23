@@ -5,6 +5,9 @@ Ouidah Reads is a simple library management application that allows users to bro
 
 The application uses Django REST-style JSON endpoints for the backend and React for the frontend.
 
+# Demo Video
+`https://drive.google.com/file/d/1BJyjuqvrya0hoImrGcSgFiNJD5sWbMDu/view?usp=share_link`
+
 ## Features
 
 - View the available book collection.
@@ -210,6 +213,9 @@ AI tools were used during development to support:
 - Reviewing implementation decisions and improving project documentation.
 
 AI-generated suggestions were reviewed, tested, and adapted during implementation.
+
+## Demo Video
+
 
 ## Future Improvements
 
